@@ -3,7 +3,7 @@
 {{
     config(
         unique_key='customer_id',
-        target_schema='GOLD',
+        schema='gold',
         strategy='check',
         check_cols=[
             'name', 'phone', 'email', 'address', 'region', 'postal_zip', 'country'
