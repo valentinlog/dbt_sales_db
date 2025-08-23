@@ -10,6 +10,8 @@ profile: 'dbt_sales_db'
 vars:
   surrogate_key_treat_nulls_as_empty_strings: true
   payment_type_values: [1, 2, 3, 4, 5, 6]
+flags:
+  use_materialization_v2: true
 
 # These configurations specify where dbt should look for different types of files.
 model-paths: ["models"]
